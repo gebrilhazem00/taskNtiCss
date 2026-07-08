@@ -1,0 +1,322 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+nav{
+     background: #181717;
+     color: white;
+     display: flex;
+     justify-content: space-between;
+     align-content: center;
+     width: 100%;
+     position: fixed;
+     border-radius: 7px;
+}
+nav img{
+    width: 40px;
+    float: right;
+}
+ nav ul{
+    display: flex;
+    list-style: none;
+    gap: 100px;
+}
+ nav ul li a{
+    color: white;
+    font-size: 20px;
+    font-style: italic;
+    text-transform: capitalize;
+    text-decoration: none;
+    margin-right: 20px;
+}
+nav ul li:hover{
+    color: beige;
+    transform: scale(.9);
+    cursor: pointer;
+}
+nav h2{
+    margin-left: 20px;
+    text-transform: uppercase;
+    color: aquamarine;
+    font-size: 24px;
+    font-weight: 700;
+    
+}
+
+nav h2 span{
+    color: greenyellow;
+}
+nav ul li+p{
+    font-size: 25px;
+   margin: 2px 35px;
+}
+#home{
+    background-color: rgb(10, 10, 26);
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+section div{
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    color: white;
+    
+}
+section div h1{
+    margin-top: 350px;
+    font-size: 90px;
+    font-weight: 500;
+    letter-spacing: 5px;
+}
+section p{
+    font-size: 35px;
+    letter-spacing: 2px;
+    margin-top: 10px;
+}
+section button{
+    background-color: rgb(10, 82, 10);
+    border: none;
+    text-transform: uppercase;
+    border-radius: 10px;
+    color: white;
+    width: 350px;
+    margin-top: 30px;
+    height: 70px;
+    font-size: 25px;
+    cursor: pointer;
+}
+section button:hover{
+    background-color: rgb(83, 124, 20);
+}
+/* offer*/
+.titleoffer{
+    margin-top: 150px;
+    text-align: center;
+    text-decoration: overline;
+    color: #382424;
+    font-size: 50px;
+    line-height: 1.9;
+    text-transform: uppercase;
+}
+div.offer-container{
+    width: 100%;
+    margin: 0 5px;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+div.offer-card{
+    /* width: 300px; */
+}
+
+div.offer-container img{
+    width: 450px;
+    opacity: .6;
+    border-radius: 5px;
+    
+}
+div.offer-container img:hover{
+    transition: opacity 1s ease-in-out;
+    opacity: 1;
+}
+div.offer-container h2{
+    color: #413e3e;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 400;
+    margin-left: 10px;
+}
+
+div.offer-container p{
+    text-align: center;
+    width: 400px;
+    margin-left: 30px;
+    font-size: 22px;
+}
+/* footer */
+footer{
+    background-color: rgba(51, 51, 51, 1);
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    text-align: center;
+    color: white;
+
+}
+footer p i{
+    margin-left: 15px;
+}
+footer div{
+    display: flex;
+    gap: 20px;
+    color: white;
+    font-size: 20px;
+}
+footer div p:hover{
+    color: blue;
+}
+footer div p:nth-child(2):hover{
+    color: yellow;
+}
+
+@media (max-width:992px){
+
+    nav{
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+    }
+
+    nav ul{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        padding: 0;
+    }
+
+    section{
+        height: 700px;
+    }
+
+    section div h1{
+        margin-top: 220px;
+        font-size: 55px;
+        text-align: center;
+    }
+
+    section p{
+        font-size: 24px;
+        text-align: center;
+    }
+
+    section button{
+        width: 250px;
+        height: 60px;
+        font-size: 20px;
+    }
+
+    .parant{
+        flex-wrap: wrap;
+        gap: 50px;
+        margin-left: 0;
+    }
+
+    .home{
+        width: 45%;
+    }
+
+    .offer-container{
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .offer-card{
+        width: 90%;
+        text-align: center;
+    }
+
+    .offer-container img{
+        width: 100%;
+        height: auto;
+    }
+
+    .offer-container p{
+        width: 100%;
+        margin: auto;
+    }
+     footer{
+        flex-wrap:wrap;
+        gap:20px;
+        padding:20px;
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    nav h2{
+        font-size:20px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        gap:15px;
+        align-items:center;
+    }
+
+    nav ul li+p{
+        margin:0;
+    }
+
+    section{
+        height:600px;
+    }
+
+    section div h1{
+        font-size:38px;
+        letter-spacing:2px;
+        margin-top:180px;
+    }
+
+    section p{
+        font-size:20px;
+        width:90%;
+    }
+
+    section button{
+        width:220px;
+        height:55px;
+        font-size:18px;
+    }
+    .home{
+        width:90%;
+    }
+
+    .titleoffer{
+        font-size:35px;
+    }
+
+    .offer-container h2{
+        font-size:30px;
+    }
+
+    .offer-container p{
+        font-size:18px;
+    }
+     footer{
+        flex-direction:column;
+        align-items:center;
+    }
+
+}
+@media (max-width:480px){
+
+    section div h1{
+        font-size:30px;
+    }
+
+    section p{
+        font-size:17px;
+    }
+
+    section button{
+        width:190px;
+        height:50px;
+        font-size:16px;
+    }
+
+    .offer-container img{
+        width:100%;
+    }
+}
+
+
